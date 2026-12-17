@@ -57,7 +57,7 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     category: "Data Analysis",
-    items: ["Supervised learning (classification, regression)", "Unsupervised learning (clustering)", "Data cleaning & visualization"],
+    items: ["Python", "pandas & NumPy", "scikit-learn", "PyTorch", "Regression & Random Forest", "K-Means, DBSCAN & PCA", "matplotlib & seaborn"],
   },
   {
     category: "Styling",
@@ -134,6 +134,13 @@ export const projects: Project[] = [
     stack: ["Next.js", "TypeScript", "Supabase", "Tailwind CSS", "shadcn/ui"],
     demo: "https://www.designhelo.com/",
     featured: true,
+  },
+  {
+    title: "Data Analysis & Machine Learning",
+    description:
+      "A team project on a real time-series dataset. Supervised models (Linear Regression, Random Forest and a PyTorch neural network) evaluated with R², MAE and RMSE, plus unsupervised analysis with K-Means, DBSCAN, PCA and silhouette scores.",
+    stack: ["Python", "pandas", "scikit-learn", "PyTorch", "seaborn"],
+    demo: "https://github.com/Hsabra22/Data-Analysis-Project",
   },
   {
     title: "E-Services Platform",
