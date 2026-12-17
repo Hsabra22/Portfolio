@@ -24,7 +24,7 @@ export const about = {
     },
     {
       title: "AI, applied",
-      detail: "Prompt-engineered features that solve a real user problem.",
+      detail: "AI features for real users, built faster with Claude Code.",
     },
     {
       title: "Web & mobile",
@@ -77,7 +77,7 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     category: "AI & Tools",
-    items: ["Groq AI", "Prompt Engineering", "Structured LLM outputs", "Vercel", "Git & GitHub", "Vitest"],
+    items: ["Claude Code", "Groq AI", "Prompt Engineering", "Structured LLM outputs", "Vercel", "Git & GitHub", "Vitest"],
   },
 ];
 
