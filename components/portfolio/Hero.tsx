@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { motion } from "framer-motion";
 import type { Variants } from "framer-motion";
 import { ArrowUpRight, Github, Linkedin } from "lucide-react";
@@ -162,25 +163,21 @@ export default function Hero() {
         >
           <div
             style={{
+              position: "relative",
               width: "100%",
               aspectRatio: "4 / 5",
               background: colors.bgElevated,
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "center",
+              overflow: "hidden",
             }}
           >
-            <span
-              style={{
-                fontFamily: fonts.display,
-                fontWeight: 500,
-                fontSize: "clamp(72px, 11vw, 148px)",
-                letterSpacing: "0.03em",
-                color: colors.gold,
-              }}
-            >
-              HS
-            </span>
+            <Image
+              src={profile.image}
+              alt={`Portrait of ${profile.name}`}
+              fill
+              priority
+              sizes="(max-width: 860px) 100vw, 480px"
+              style={{ objectFit: "cover", objectPosition: "center top" }}
+            />
           </div>
         </motion.div>
       </div>

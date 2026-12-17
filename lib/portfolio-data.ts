@@ -11,7 +11,7 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/hassan-sabra",
   linkedinHandle: "Hassan Sabra",
   portfolio: "https://hassan-sabra.vercel.app",
-  image: "/Image.jpg",
+  image: "/hassan.jpg",
 };
 
 export const about = {
