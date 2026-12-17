@@ -1,8 +1,8 @@
 export const profile = {
   name: "Hassan Sabra",
-  role: "Full-Stack AI Engineer",
+  role: "Full-Stack Developer",
   tagline:
-    "Final-year Computer Science student building production-ready web platforms with Next.js, Laravel and Supabase — and layering in AI where it earns its place.",
+    "Computer Science graduate building production platforms for real clients with Next.js, React Native, Laravel and Supabase — and layering in AI and data where they earn their place.",
   email: "hassan.sabra2005@gmail.com",
   phone: "+961 81 829 462",
   location: "Beirut, Lebanon",
@@ -10,13 +10,13 @@ export const profile = {
   githubHandle: "Hsabra22",
   linkedin: "https://www.linkedin.com/in/hassan-sabra",
   linkedinHandle: "Hassan Sabra",
-  portfolio: "https://portfolio-ten-tealh2k9g74e23.vercel.app",
+  portfolio: "https://hassan-sabra.vercel.app",
   image: "/Image.jpg",
 };
 
 export const about = {
   paragraph:
-    "I'm a full-stack developer and final-year Computer Science student at Antonine University, graduating December 2026. My work spans modern frontends in Next.js and React, Laravel/PHP backends, and Supabase for auth, storage and data — deployed through Azure CI/CD pipelines. Alongside that, I build AI-powered features with Groq and careful prompt engineering, and I've completed a QA internship stress-testing a full ERP/POS system.",
+    "I'm a full-stack developer with a B.Sc. in Computer Science from Antonine University, completed in three years. I build web apps in Next.js and React, mobile apps in React Native, and backends in Laravel and Supabase, deployed through CI/CD pipelines. My work runs in the real world: Football XP is rolling out across Lebanon with the Lebanese Football Association, and Design Helo powers a real furniture store. I also build AI features with Groq, analyse data with supervised and unsupervised methods, and completed a QA internship at WebShortcut testing a production ERP/POS system.",
   highlights: [
     {
       title: "Full-stack delivery",
@@ -27,12 +27,12 @@ export const about = {
       detail: "Prompt-engineered features that solve a real user problem.",
     },
     {
-      title: "Cloud & CI/CD",
-      detail: "Azure pipelines and Docker for repeatable deployments.",
+      title: "Web & mobile",
+      detail: "Next.js on the web, React Native on mobile — one TypeScript skill set.",
     },
     {
-      title: "Quality-minded",
-      detail: "QA internship experience testing a production ERP/POS system.",
+      title: "Data analysis",
+      detail: "Supervised and unsupervised methods to turn data into decisions.",
     },
   ],
 };
@@ -45,11 +45,19 @@ export type SkillGroup = {
 export const skillGroups: SkillGroup[] = [
   {
     category: "Frontend",
-    items: ["React.js", "Next.js", "TypeScript", "JavaScript", "React Native (basic)"],
+    items: ["React.js", "Next.js", "TypeScript", "JavaScript"],
+  },
+  {
+    category: "Mobile",
+    items: ["React Native", "Cross-platform iOS & Android apps", "PWA"],
   },
   {
     category: "Backend",
-    items: ["Laravel (PHP)", "Supabase (Auth, Database, Storage)", "REST APIs"],
+    items: ["Laravel (PHP)", "Supabase (PostgreSQL, Auth, Storage, RLS)", "REST APIs", "SQL"],
+  },
+  {
+    category: "Data Analysis",
+    items: ["Supervised learning (classification, regression)", "Unsupervised learning (clustering)", "Data cleaning & visualization"],
   },
   {
     category: "Styling",
@@ -69,7 +77,7 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     category: "AI & Tools",
-    items: ["Groq AI", "Prompt Engineering", "AI Integration", "Vercel", "GitHub", "Axios"],
+    items: ["Groq AI", "Prompt Engineering", "Structured LLM outputs", "Vercel", "Git & GitHub", "Vitest"],
   },
 ];
 
@@ -83,7 +91,7 @@ export type ExperienceItem = {
 export const experience: ExperienceItem[] = [
   {
     role: "QA Intern — ERP / POS Systems",
-    org: "ERP & POS Software Company, Lebanon",
+    org: "WebShortcut, Lebanon",
     dates: "Jan 2026 – Mar 2026",
     bullets: [
       "Tested a full Point-of-Sale (POS) and ERP system covering sales, inventory, and reporting modules.",
@@ -104,19 +112,34 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    title: "E-Services Admin Platform",
+    title: "Football XP — Lebanese Youth Football Platform",
     description:
-      "A full-stack government e-services portal where public entities publish services — identity documents, family records and more — and citizens browse and purchase them, with multi-role authentication and order tracking.",
-    stack: ["Laravel", "Next.js", "Supabase"],
+      "The performance and fantasy platform for Lebanese youth football, set to roll out across Lebanon in collaboration with the Lebanese Football Association. Official referee match stats turn into player XP, levels, position-based rankings, scouting ratings and achievements, with season prizes for top players. Fans play a weekly fantasy game with captains, chips and private leagues. Includes a Groq AI coach and performance analysis with weekly usage limits, memberships and payments, a full admin panel, PWA support and hardened Supabase row-level security.",
+    stack: ["Next.js", "TypeScript", "Supabase", "PostgreSQL", "Groq AI", "Tailwind CSS", "Vitest"],
+    demo: "https://lebanese-football-xp.vercel.app/",
     featured: true,
   },
   {
-    title: "Football XP",
+    title: "TrainiFy — AI Fitness Coaching Platform",
     description:
-      "A football companion platform with an AI chatbot at its core — I prompt-engineered a Groq-powered assistant that helps players with guidance and support, wired into a Next.js and Supabase stack.",
-    stack: ["Next.js", "TypeScript", "Supabase", "Tailwind CSS", "shadcn/ui", "Groq AI"],
-    demo: "https://lebanese-football-xp.vercel.app/",
+      "A fitness coaching marketplace with three roles: customers, trainers and admins. Customers order coaching packages from trainers, get AI-generated multi-week training programs, track progress with check-ins and message their coach. Trainers build and adjust programs with AI feedback, and admins manage trainers, the catalog, orders and payments. Secured with JWT httpOnly cookies, role-based routing and Supabase row-level security, with AI calls rate-limited in PostgreSQL.",
+    stack: ["Next.js", "TypeScript", "Supabase", "Groq AI", "TanStack Query", "Zod"],
+    demo: "https://trainifygen.vercel.app/",
     featured: true,
+  },
+  {
+    title: "Design Helo — Furniture Store",
+    description:
+      "A live website for a real furniture store at designhelo.com. Customers browse the catalog and the store presents its designs and collections through a modern, responsive interface.",
+    stack: ["Next.js", "TypeScript", "Supabase", "Tailwind CSS", "shadcn/ui"],
+    demo: "https://www.designhelo.com/",
+    featured: true,
+  },
+  {
+    title: "E-Services Platform",
+    description:
+      "A full-stack government e-services portal where public entities publish services — identity documents, family records and more — and citizens browse and purchase them, with multi-role authentication and order tracking.",
+    stack: ["Laravel", "Next.js", "Supabase"],
   },
   {
     title: "Resumify",
@@ -124,20 +147,6 @@ export const projects: Project[] = [
       "An AI resume generator built on prompt engineering with Groq. Handles authentication, form validation, cloud storage and dynamic resume generation from a user's raw input.",
     stack: ["Next.js", "TypeScript", "Supabase", "Groq AI"],
     demo: "https://resumify-2ddk.vercel.app/",
-  },
-  {
-    title: "TrainiFy",
-    description:
-      "An AI-driven fitness plan generator that turns a short intake form into a personalized workout program, with full authentication and a production deployment on Vercel.",
-    stack: ["Next.js", "TypeScript", "Supabase", "Groq AI"],
-    demo: "https://trainifygen.vercel.app/",
-  },
-  {
-    title: "Design Helo",
-    description:
-      "A furniture design and catalog platform with a modern, responsive interface for browsing and presenting pieces, built on a Next.js and Supabase stack.",
-    stack: ["Next.js", "TypeScript", "Supabase", "Tailwind CSS", "shadcn/ui"],
-    demo: "https://design-helo.vercel.app/",
   },
   {
     title: "Library Management Platform",
@@ -159,8 +168,8 @@ export const education = {
   degree: "B.Sc. in Computer Science",
   school: "Antonine University",
   location: "Baabda, Lebanon",
-  dates: "2023 – Dec 2026",
-  note: "Third year · expected graduation December 2026",
+  dates: "2023 – 2026",
+  note: "Bachelor's degree completed in three years",
 };
 
 export type Certification = {
@@ -180,11 +189,11 @@ export const certifications: Certification[] = [
 
 export type Language = {
   name: string;
-  level: "Native" | "Communicative" | "Basic";
+  level: "Native" | "Working proficiency" | "Basic";
 };
 
 export const languages: Language[] = [
   { name: "Arabic", level: "Native" },
-  { name: "English", level: "Communicative" },
+  { name: "English", level: "Working proficiency" },
   { name: "French", level: "Basic" },
 ];

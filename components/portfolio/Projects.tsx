@@ -21,7 +21,7 @@ export default function Projects() {
         >
           <h2 style={heading2}>Selected Work</h2>
           <p style={{ fontFamily: fonts.body, fontSize: 15, color: colors.inkMuted, margin: 0 }}>
-            {projects.length} projects, spanning e-government, AI tooling and commerce.
+            {projects.length} projects, spanning sports tech, AI, e-government and real-world commerce.
           </p>
         </div>
 
