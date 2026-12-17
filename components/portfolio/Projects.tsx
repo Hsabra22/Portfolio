@@ -51,24 +51,6 @@ export default function Projects() {
               }}
               className="project-card"
             >
-              {project.featured && (
-                <span
-                  style={{
-                    display: "inline-block",
-                    fontFamily: fonts.body,
-                    fontSize: 11.5,
-                    fontWeight: 700,
-                    letterSpacing: "0.03em",
-                    color: colors.gold,
-                    border: `1px solid ${colors.hairlineStrong}`,
-                    padding: "5px 10px",
-                    marginBottom: 18,
-                  }}
-                >
-                  AI-powered
-                </span>
-              )}
-
               <div
                 style={{
                   display: "flex",
